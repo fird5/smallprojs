@@ -1,21 +1,13 @@
-import { i as __toESM } from "../_runtime.mjs";
-import { R as require_react, _ as useRouter, f as createRouter, g as createRootRoute, h as createFileRoute, l as Scripts, m as lazyRouteComponent, p as Outlet, u as HeadContent, v as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
-import { n as TSS_SERVER_FUNCTION, r as getServerFnById, t as createServerFn } from "./ssr.mjs";
-import { r as TriangleAlert } from "../_libs/lucide-react.mjs";
+import { i as __toESM, n as __exportAll } from "../_runtime.mjs";
+import { n as require_react } from "../_libs/@radix-ui/react-compose-refs+[...].mjs";
+import { _ as createRootRoute, g as createFileRoute, h as lazyRouteComponent, l as Scripts, m as Outlet, p as createRouter, u as HeadContent, y as useRouter } from "../_libs/@tanstack/react-router+[...].mjs";
+import { n as require_jsx_runtime } from "../_libs/radix-ui__react-context+react.mjs";
+import { t as TriangleAlert } from "../_libs/lucide-react.mjs";
 import { a as union, i as string, n as number, r as object, t as literal } from "../_libs/zod.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-Ktr-FuPZ.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-CU-QNOBY.js
+var router_CU_QNOBY_exports = /* @__PURE__ */ __exportAll({ getRouter: () => getRouter });
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
-var __defProp = Object.defineProperty;
-var __exportAll = (all, no_symbols) => {
-	let target = {};
-	for (var name in all) __defProp(target, name, {
-		get: all[name],
-		enumerable: true
-	});
-	if (!no_symbols) __defProp(target, Symbol.toStringTag, { value: "Module" });
-	return target;
-};
 function AppErrorComponent({ error }) {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("main", {
 		className: "flex min-h-screen flex-col items-center justify-center gap-3 px-6 text-center bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-50",
@@ -282,9 +274,9 @@ function PreviewHostBridge() {
 	}, [router]);
 	return null;
 }
-var styles_default = "/assets/styles-CYe_bh1y.css";
-var APP_NAME = "Puff";
-var Route$1 = createRootRoute({
+var styles_default = "/assets/styles-Cm7889AO.css";
+var APP_NAME = "Mosque Payroll";
+var Route$5 = createRootRoute({
 	head: () => ({
 		meta: [
 			{ charSet: "utf-8" },
@@ -295,11 +287,11 @@ var Route$1 = createRootRoute({
 			{ title: APP_NAME },
 			{
 				name: "description",
-				content: "Live Singapore PSI for the region you are in, plus a small air-quality pal."
+				content: "Singapore-standard payroll for mosque staff — CPF, SDL and community fund contributions."
 			},
 			{
 				name: "theme-color",
-				content: "#F3EEE4"
+				content: "#0F4D3C"
 			}
 		],
 		links: [
@@ -345,37 +337,44 @@ var Route$1 = createRootRoute({
 		] })]
 	})
 });
-var createSsrRpc = (functionId) => {
-	const url = "/_serverFn/" + functionId;
-	const serverFnMeta = { id: functionId };
-	const fn = async (...args) => {
-		return (await getServerFnById(functionId, { origin: "server" }))(...args);
-	};
-	return Object.assign(fn, {
-		url,
-		serverFnMeta,
-		[TSS_SERVER_FUNCTION]: true
-	});
+var $$splitComponentImporter$4 = () => import("./routes-D8fdyvcS.mjs");
+var Route$4 = createFileRoute("/")({ component: lazyRouteComponent($$splitComponentImporter$4, "component") });
+var $$splitComponentImporter$3 = () => import("./employees-1AYMWHxT.mjs");
+var Route$3 = createFileRoute("/employees")({ component: lazyRouteComponent($$splitComponentImporter$3, "component") });
+var $$splitComponentImporter$2 = () => import("./payroll-C8RZT_gQ.mjs");
+var Route$2 = createFileRoute("/payroll")({ component: lazyRouteComponent($$splitComponentImporter$2, "component") });
+var $$splitComponentImporter$1 = () => import("./payslips-D8XCqnT_.mjs");
+var Route$1 = createFileRoute("/payslips")({ component: lazyRouteComponent($$splitComponentImporter$1, "component") });
+var $$splitComponentImporter = () => import("./settings-CX0wpY75.mjs");
+var Route = createFileRoute("/settings")({ component: lazyRouteComponent($$splitComponentImporter, "component") });
+var rootRouteChildren = {
+	IndexRoute: Route$4.update({
+		id: "/",
+		path: "/",
+		getParentRoute: () => Route$5
+	}),
+	EmployeesRoute: Route$3.update({
+		id: "/employees",
+		path: "/employees",
+		getParentRoute: () => Route$5
+	}),
+	PayrollRoute: Route$2.update({
+		id: "/payroll",
+		path: "/payroll",
+		getParentRoute: () => Route$5
+	}),
+	PayslipsRoute: Route$1.update({
+		id: "/payslips",
+		path: "/payslips",
+		getParentRoute: () => Route$5
+	}),
+	SettingsRoute: Route.update({
+		id: "/settings",
+		path: "/settings",
+		getParentRoute: () => Route$5
+	})
 };
-var getAirSnapshot = createServerFn({ method: "GET" }).handler(createSsrRpc("0993f2c162df31524fabf363f9daa39bc93d839a10d5143295d05681cfd0bab6"));
-var $$splitComponentImporter = () => import("./routes-B7u4fHow.mjs");
-var Route = createFileRoute("/")({
-	loader: async () => {
-		try {
-			return await getAirSnapshot();
-		} catch {
-			return null;
-		}
-	},
-	component: lazyRouteComponent($$splitComponentImporter, "component")
-});
-var rootRouteChildren = { IndexRoute: Route.update({
-	id: "/",
-	path: "/",
-	getParentRoute: () => Route$1
-}) };
-var routeTree = Route$1._addFileChildren(rootRouteChildren)._addFileTypes();
-var router_exports = /* @__PURE__ */ __exportAll({ getRouter: () => getRouter });
+var routeTree = Route$5._addFileChildren(rootRouteChildren)._addFileTypes();
 function getRouter() {
 	return createRouter({
 		routeTree,
@@ -383,4 +382,4 @@ function getRouter() {
 	});
 }
 //#endregion
-export { Route as n, getAirSnapshot as r, router_exports as t };
+export { getRouter, router_CU_QNOBY_exports as t };

@@ -3,7 +3,7 @@ import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
 
-const APP_NAME = "Puff";
+const APP_NAME = "Mosque Payroll";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -13,9 +13,9 @@ export const Route = createRootRoute({
       { title: APP_NAME },
       {
         name: "description",
-        content: "Live Singapore PSI for the region you are in, plus a small air-quality pal.",
+        content: "Singapore-standard payroll for mosque staff — CPF, SDL and community fund contributions.",
       },
-      { name: "theme-color", content: "#F3EEE4" },
+      { name: "theme-color", content: "#0F4D3C" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },

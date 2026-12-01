@@ -37,14 +37,16 @@ index.html?sheet=<csv link>&uen=<UEN>&name=<name under QR>&ref=<payment referenc
 | `ref`    | Reference that appears in the bank statement (default MASJIDFUND)|
 | `target` | Weekly amount needed (default 8000)                              |
 | `poll`   | Seconds between sheet checks (minimum 15, default 60)            |
-| `scene`  | `C` water jar (default), `A` sea and pearl, `B` dawn lantern     |
 
 Until a UEN is set, the QR is a clearly marked sample. Until a sheet is connected, a banner says the figures are samples.
 
 ## Keys
 
 - `D` opens settings and the preview tools (preview any amount, simulate a gift).
-- `1`, `2`, `3` switch between the three pictures.
+
+## Screen sizes
+
+The display fits itself to whatever size or shape the browser window is: 4K, 1080p, a short window with browser bars, 4:3, ultra-wide, tablets and phones. On wide windows the jar is on the left and the amount and QR are on the right. On tall or narrow windows everything stacks in one column (it scrolls if the window is very short). Resizing the window re-fits it within a second. For a TV, press F11 for full screen.
 
 ## Before it goes on the TVs
 
